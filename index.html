@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ozon PetCare — Экосистема</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <h1>Ozon PetCare</h1>
+        <p class="subtitle">Интерактивная витрина инициатив</p>
+
+        <nav id="initiative-nav" class="initiative-nav">
+          <button class="nav-btn active" data-target="home">Главный экран</button>
+          <button class="nav-btn" data-target="profile">Карточка питомца</button>
+          <button class="nav-btn" data-target="food">Питание</button>
+          <button class="nav-btn" data-target="calendar">Календарь</button>
+          <button class="nav-btn" data-target="medcard">Медкарта</button>
+          <button class="nav-btn" data-target="ecosystem">Карта экосистемы</button>
+          <button class="nav-btn" data-target="initiative-profile">Инициатива: Цифровой профиль</button>
+          <button class="nav-btn" data-target="initiative-services">Инициатива: PetServices</button>
+          <button class="nav-btn" data-target="initiative-content">Инициатива: Контентная вертикаль</button>
+          <button class="nav-btn" data-target="initiative-marketing">Инициатива: Маркетинг-микс</button>
+        </nav>
+      </aside>
+
+      <main class="content">
+        <section id="home" class="screen active">
+          <h2>Мой питомец</h2>
+          <div class="phone-frame">
+            <div class="pet-card">
+              <img src="https://images.unsplash.com/photo-1525253013412-55c1a69a5738?w=400" alt="Рекс" />
+              <h3>Рекс</h3>
+              <p>Бордер-колли · кобель · 3 года 4 мес · 22 кг</p>
+              <div class="chips">
+                <span>Стерилизован</span>
+                <span class="chip-green">Подписка PetCare</span>
+              </div>
+            </div>
+            <div class="quick-grid">
+              <article><strong>Медкарта</strong><span>3 прививки</span></article>
+              <article><strong>Календарь</strong><span>Осмотр через 12 дней</span></article>
+              <article><strong>Питание</strong><span>Pro Plan 12 кг</span></article>
+              <article><strong>AI-ассистент</strong><span>Задать вопрос</span></article>
+              <article><strong>Чат с вет.</strong><span>24/7 по подписке</span></article>
+              <article><strong>Подписка</strong><span>PetCare 500 ₽/мес</span></article>
+            </div>
+          </div>
+        </section>
+
+        <section id="profile" class="screen">
+          <h2>Карточка питомца</h2>
+          <div class="list-card">
+            <p><strong>Рекс</strong> · Бордер-колли · 3 года 4 мес</p>
+            <ul>
+              <li>Основные данные</li>
+              <li>Здоровье</li>
+              <li>Питание</li>
+              <li>Документы</li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="food" class="screen">
+          <h2>Питание Рекса</h2>
+          <div class="list-card">
+            <p><strong>Pro Plan OptiBalance</strong> · 12 кг</p>
+            <p>Расход: ~400 г/день · Остаток: 35%</p>
+            <div class="progress"><span style="width:35%"></span></div>
+            <button>Заказать снова</button>
+          </div>
+        </section>
+
+        <section id="calendar" class="screen">
+          <h2>Календарь Рекса</h2>
+          <div class="timeline">
+            <article><b>18 апреля 2026</b><p>Ежегодный осмотр</p></article>
+            <article><b>23 апреля 2026</b><p>Обработка от клещей</p></article>
+            <article><b>8 июля 2026</b><p>Ревакцинация Nobivac</p></article>
+          </div>
+        </section>
+
+        <section id="medcard" class="screen">
+          <h2>Медкарта Рекса</h2>
+          <div class="timeline">
+            <article><b>15 марта 2026</b><p>Консультация онлайн</p></article>
+            <article><b>8 января 2026</b><p>Вакцинация Nobivac DHPPi + Rabies</p></article>
+            <article><b>15 октября 2025</b><p>Обработка от паразитов</p></article>
+          </div>
+        </section>
+
+        <section id="ecosystem" class="screen wide">
+          <h2>To Be: Экосистема вокруг профиля питомца</h2>
+          <div class="columns four">
+            <article><h3>PetClub</h3><p>Контент, комьюнити, гайды</p></article>
+            <article><h3>PetStore</h3><p>Товары, ветаптека, подписка</p></article>
+            <article><h3>PetServices</h3><p>Телевет, груминг, выгул</p></article>
+            <article><h3>PetBusiness</h3><p>SaaS для клиник и продавцов</p></article>
+          </div>
+        </section>
+
+        <section id="initiative-profile" class="screen wide">
+          <h2>Инициатива: Цифровой профиль питомца</h2>
+          <div class="columns two">
+            <article>
+              <h3>Ядро продукта</h3>
+              <ul>
+                <li>Медкарта, календарь, питание, документы</li>
+                <li>AI-ассистент с персональным контекстом</li>
+                <li>Автообогащение из покупок и консультаций</li>
+              </ul>
+            </article>
+            <article>
+              <h3>Эффекты</h3>
+              <ul>
+                <li>Рост конверсии в подписку</li>
+                <li>Повторные покупки и удержание</li>
+                <li>Персональные рекомендации</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section id="initiative-services" class="screen wide">
+          <h2>Инициатива: PetServices — платформа услуг</h2>
+          <div class="columns three">
+            <article><h3>Телеветеринария</h3><p>Видео, чат 24/7, медкарта</p></article>
+            <article><h3>Маркетплейс SMB</h3><p>Клиники, груминг, эквайринг</p></article>
+            <article><h3>Частные исполнители</h3><p>Выгульщики, кинологи, догситтеры</p></article>
+          </div>
+        </section>
+
+        <section id="initiative-content" class="screen wide">
+          <h2>Инициатива: B2B PetClub контентный блог</h2>
+          <div class="columns two">
+            <article>
+              <h3>Продукты</h3>
+              <p>Retail Media, контент-платформа, SaaS-панель записи.</p>
+            </article>
+            <article>
+              <h3>Ценность</h3>
+              <p>Трафик, SEO, лиды, монетизация контента для Ozon и партнёров.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="initiative-marketing" class="screen wide">
+          <h2>Инициатива: Маркетинговый микс</h2>
+          <div class="columns four">
+            <article><h3>Внешний Online</h3><p>Яндекс Директ, VK, блогеры</p></article>
+            <article><h3>Внешний Offline</h3><p>OOH, ТВ, выставки, ПВЗ</p></article>
+            <article><h3>Внутренние Ozon</h3><p>Push, баннеры, Ozon клуб</p></article>
+            <article><h3>Retail Media</h3><p>Спонсорка, рекомендации, пуши</p></article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
